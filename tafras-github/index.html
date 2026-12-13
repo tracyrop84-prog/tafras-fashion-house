@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tafras Fashion House · Collector’s Edition</title>
+<meta name="description" content="Open the collector boxes and explore handmade garments, headwear and accessories by Tracy Kiprop.">
+<link rel="stylesheet" href="style.css">
+<script src="gallery.js" defer></script>
+</head>
+<body>
+<header><a class="wordmark" href="#shelf">Tafras Fashion House</a><nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#studio">About</a><a href="https://tracy-kiprop-studio-portfolio.aglowbean2048.chatgpt.site">Developer Portfolio</a></nav></header>
+<main>
+<p class="shelf-caption" id="shelf-help">Select a box to explore the design.</p>
+<section class="shelf" id="shelf" aria-labelledby="title" aria-describedby="shelf-help">
+<h1 id="title" class="sr-only">Tafras Fashion House Collector’s Edition</h1>
+<img class="shelf-scene" src="images/collector-shelf.webp" width="1536" height="1024" alt="">
+<div class="wall-light" aria-hidden="true"><div class="window-shadow"></div></div>
+<div class="shelf-items">
+  <button class="shelf-piece gown" data-piece="red-gown" aria-label="Open Red Evening Gown"><img src="images/box-red-gown.webp" alt=""><span class="box-cue" aria-hidden="true">Open box</span></button>
+  <button class="shelf-piece green" data-piece="green-gold" aria-label="Open Green and Gold Dress"><img src="images/box-green-gold.webp" alt=""><span class="box-cue" aria-hidden="true">Open box</span></button>
+  <button class="shelf-piece bonnet" data-piece="yellow-bonnet" aria-label="Open Yellow Bonnet"><img src="images/box-yellow-bonnet.webp" alt=""><span class="box-cue" aria-hidden="true">Open box</span></button>
+  <button class="shelf-piece tote" data-piece="tote-slippers" aria-label="Open Tote and Slippers"><img src="images/box-tote-slippers.webp" alt=""><span class="box-cue" aria-hidden="true">Open box</span></button>
+</div>
+</section>
+<section id="collection" aria-labelledby="collection-title">
+<div class="section-head"><h2 id="collection-title">The Collection</h2><div id="filters" aria-label="Filter the collection"></div></div>
+<div id="gallery"></div>
+</section>
+<section id="studio"><h2>Tafras Fashion House</h2><p>A quiet, hands-on creative outlet alongside my work in software engineering.</p><p>This is a personal archive of garments I’ve made from scratch, including dresses, bonnets, headwraps, and slippers. Each piece is cut, stitched, and finished by me.</p></section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><p class="footer-name">Tafras Fashion House</p><p class="footer-credit">Designed and made by Tracy Kiprop</p></div>
+    <nav aria-label="Footer navigation">
+      <a href="#collection">Explore the Collection</a>
+      <a href="https://tracy-kiprop-studio-portfolio.aglowbean2048.chatgpt.site">Back to Developer Portfolio</a>
+    </nav>
+  </div>
+</footer>
+<dialog aria-labelledby="piece-title">
+  <div class="detail">
+    <button class="close" type="button" aria-label="Close detail">×</button>
+    <div class="box-stage">
+      <div class="display-box">
+        <img class="garment-view" alt="">
+        <div class="box-door" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="detail-copy"><p class="category"></p><h2 id="piece-title"></h2><p class="description"></p></div>
+  </div>
+</dialog>
+</body>
+</html>
